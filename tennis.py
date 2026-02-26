@@ -57,9 +57,7 @@ def main():
     print(statistiche_mensili)
 
 
-    plt.figure(figsize=(12, 6))
-    plt.plot(df.index, df['Visitatori'], alpha=0.3, label='Visitatori Giornalieri', color='gray')
-    plt.show()
+   
     statistiche_mensili.columns = ["media_mensile", "deviazione_standard"]
 
     # --- VISUALIZZAZIONE DEI DATI ---
